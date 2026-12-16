@@ -1,6 +1,6 @@
 <a href="https://kr1ka.online/"><img src="assets/profile.svg" width="100%" alt="kr1ka — Python, Kotlin, Denizen. Перейти на личный сайт"></a>
 
-Я **Илья**, техадмин GrateCraft. Пишу плагины для Minecraft и утилиты для ПК.
+Пишу плагины для Minecraft и утилиты для ПК.
 
 <p>
 <a href="https://github.com/kr1kaTF/CodexSwap"><picture>
