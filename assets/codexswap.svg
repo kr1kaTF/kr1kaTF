@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 126" width="900" height="126" role="img" aria-labelledby="title">
+  <title id="title">01 — CodexSwap. Переключение аккаунтов Codex без потери чата. Открыть репозиторий</title>
+  <rect x=".75" y=".75" width="898.5" height="124.5" rx="14" fill="#151514" stroke="#51504c" stroke-width="1.5"/>
+  <rect x="28" y="24" width="46" height="36" rx="7" fill="#232322" stroke="#454543"/>
+  <g font-family="Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="51" y="49" text-anchor="middle" fill="#d0cfc8" font-size="20">01</text>
+    <text x="299" y="48" fill="#e4d8bd" font-size="18">Windows / Linux</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', sans-serif">
+    <text x="94" y="53" fill="#f2f1eb" font-size="32" font-weight="750" letter-spacing="-.9">CodexSwap</text>
+    <text x="95" y="94" fill="#c1c0b9" font-size="22">Меняй аккаунты Codex и продолжай тот же чат.</text>
+    <rect x="714" y="38" width="156" height="50" rx="9" fill="#e9e3d6"/>
+    <text x="742" y="70" fill="#111" font-size="20" font-weight="650">GitHub</text>
+    <path d="M828 69l13 -13m-13 0h13v13" stroke="#111" stroke-width="2.2" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 126" width="900" height="126" role="img" aria-labelledby="title">
+  <title id="title">02 — GrateCraft. Мини-игры и механики для Minecraft. Смотреть работы</title>
+  <rect x=".75" y=".75" width="898.5" height="124.5" rx="14" fill="#111" stroke="#363635" stroke-width="1.5"/>
+  <rect x="28" y="24" width="46" height="36" rx="7" fill="#202020" stroke="#373737"/>
+  <g font-family="Consolas, 'DejaVu Sans Mono', monospace">
+    <text x="51" y="49" text-anchor="middle" fill="#d0cfc8" font-size="20">02</text>
+    <text x="299" y="48" fill="#e4d8bd" font-size="18">Minecraft</text>
+  </g>
+  <g font-family="Inter, 'Segoe UI', sans-serif">
+    <text x="94" y="53" fill="#f2f1eb" font-size="32" font-weight="750" letter-spacing="-.9">GrateCraft</text>
+    <text x="95" y="94" fill="#c1c0b9" font-size="22">Мини-игры, поиск кладов и питомцы на сервере.</text>
+    <rect x="714" y="38" width="156" height="50" rx="9" fill="#191918" stroke="#494945" stroke-width="1.5"/>
+    <text x="741" y="70" fill="#f2f1eb" font-size="20" font-weight="650">Работы</text>
+    <path d="M828 69l13 -13m-13 0h13v13" stroke="#f2f1eb" stroke-width="2.2" fill="none"/>
+  </g>
+</svg>
